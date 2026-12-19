@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="格物天枢 · QuantaForge V3.3 — 融合八大物理支柱 40 专题五维第一性原理星图、40 组 POE 反事实交互物理仿真（全站 43 组）、22 座物理史里程碑、20 大前沿科研案例、6 大工程实战工坊、272 题第一性原理推演道场与 5 模式苏格拉底 AI 科研台的深度物理学工作室。" />
+  <title>格物天枢 · QuantaForge V3.3 — 物理学第一性原理、交互仿真与 AI 科研工作室</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230F172A'/%3E%3Cellipse cx='16' cy='16' rx='11' ry='4.6' fill='none' stroke='%2338BDF8' stroke-width='1.7' transform='rotate(-30 16 16)'/%3E%3Cellipse cx='16' cy='16' rx='11' ry='4.6' fill='none' stroke='%2338BDF8' stroke-width='1.7' transform='rotate(30 16 16)'/%3E%3Cellipse cx='16' cy='16' rx='11' ry='4.6' fill='none' stroke='%23FFFFFF' stroke-width='1.5' stroke-opacity='0.8' transform='rotate(90 16 16)'/%3E%3Ccircle cx='16' cy='16' r='2.6' fill='%23FFFFFF'/%3E%3C/svg%3E" />
+
+  <!-- Inline anti-flicker theme initialization (default: light / Warm Paper Editorial) -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('quantaforge_theme_v1');
+        var theme = (saved === 'dark' || saved === 'light') ? saved : 'light';
+        document.documentElement.dataset.theme = theme;
+      } catch (e) {
+        document.documentElement.dataset.theme = 'light';
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="./vendor/katex/katex.min.css" />
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/layout.css" />
+  <link rel="stylesheet" href="./css/modules.css" />
+  <link rel="stylesheet" href="./css/fp-core.css" />
+  <link rel="stylesheet" href="./css/radio-player.css" />
+  <link rel="stylesheet" href="css/workshops.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- ==================== 56PX SINGLE-ROW TOPBAR ==================== -->
+    <header class="topbar" role="banner">
+      <button type="button" class="topbar-brand" data-action="goto-lobby" aria-label="返回格物天枢总览大厅">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <ellipse cx="12" cy="12" rx="9.5" ry="3.9" transform="rotate(-32 12 12)"></ellipse>
+            <ellipse cx="12" cy="12" rx="9.5" ry="3.9" transform="rotate(32 12 12)"></ellipse>
+            <ellipse cx="12" cy="12" rx="9.5" ry="3.9" transform="rotate(90 12 12)" opacity="0.65"></ellipse>
+            <circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none"></circle>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">格物天枢</span>
+          <span class="brand-en">QuantaForge</span>
+        </span>
+      </button>
+
+      <nav class="nav-tabs" aria-label="主导航">
+        <button type="button" class="nav-btn active" data-view="lobby">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+            <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+            <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+            <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+          </svg>
+          <span>总览大厅</span>
+        </button>
+
+        <button type="button" class="nav-btn" data-view="curriculum">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="5" r="2.5"></circle>
+            <circle cx="5" cy="18" r="2.5"></circle>
+            <circle cx="19" cy="18" r="2.5"></circle>
+            <line x1="10.7" y1="7.2" x2="6.3" y2="15.8"></line>
+            <line x1="13.3" y1="7.2" x2="17.7" y2="15.8"></line>
+            <line x1="7.5" y1="18" x2="16.5" y2="18"></line>
+          </svg>
+          <span>物理星图</span>
+        </button>
+
+        <button type="button" class="nav-btn" data-view="history">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="3 17 9 11 13 15 21 7"></polyline>
+            <polyline points="16 7 21 7 21 12"></polyline>
+          </svg>
+          <span>物理史脉</span>
+        </button>
+
+        <button type="button" class="nav-btn" data-view="cases">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 18h6"></path>
+            <path d="M10 22h4"></path>
+            <path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"></path>
+          </svg>
+          <span>案例启迪</span>
+        </button>
+
+        <button type="button" class="nav-btn" data-view="dojo">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14.5 17.5L3 6V3h3l11.5 11.5"></path>
+            <path d="M13 19l6-6"></path>
+            <path d="M16 16l4 4"></path>
+            <path d="M19 21l2-2"></path>
+          </svg>
+          <span>推演道场</span>
+          <span id="nav-dojo-badge" class="nav-badge" hidden>0</span>
+        </button>
+
+        <button type="button" class="nav-btn" data-view="research">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M10 2v7.31"></path>
+            <path d="M14 2v7.31"></path>
+            <path d="M8.5 2h7"></path>
+            <path d="M6 19.5A2.5 2.5 0 0 0 8.5 22h7a2.5 2.5 0 0 0 2.5-2.5c0-.66-.26-1.3-.73-1.77L14 14.45V9.31h-4v5.14l-3.27 3.28c-.47.47-.73 1.11-.73 1.77z"></path>
+          </svg>
+          <span>AI 科研台</span>
+          <span id="nav-ai-dot" class="nav-ai-dot" title="AI 通道状态"></span>
+        </button>
+      </nav>
+
+      <div class="topbar-actions">
+        <div id="study-mode-slot" class="af-mode-slot"></div>
+        <button type="button" id="btn-theme-toggle" class="topbar-tool-btn topbar-icon-btn" title="切换明 / 暗工作室主题" aria-label="切换明暗主题">
+          <span class="theme-icon-moon" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </span>
+          <span class="theme-icon-sun" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+          </span>
+        </button>
+
+        <button type="button" id="btn-open-radio" class="topbar-tool-btn" title="打开物理随身听电台（49 讲闭眼听 / 锁屏连播）" aria-label="打开物理随身听电台">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+            <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
+          </svg>
+          <span class="btn-label-hide-sm">随身听</span>
+          <span class="qf-radio-live-dot" aria-hidden="true"></span>
+        </button>
+
+        <button type="button" id="btn-open-formulas" class="topbar-tool-btn" title="打开全站 40 专题物理方程速查与进度抽屉">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+          </svg>
+          <span class="btn-label-hide-sm">方程速查</span>
+        </button>
+
+        <button type="button" id="btn-open-account" class="topbar-tool-btn" title="管理从简平台账号与 AI 模型接口">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+          <span id="account-btn-label">账号 / 模型</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- ==================== VIEW 1: LOBBY ==================== -->
+    <main id="view-lobby" class="view active">
+      <section class="af-hero" aria-label="物理工作室核心导览">
+        <div class="af-hero-left">
+          <div class="af-eyebrow">QUANTAFORGE V3.3 · 格物天枢物理工作室</div>
+          <h1 class="af-display-title">
+            以作用量定天枢，<br />
+            <span class="af-title-accent">将物理直觉淬炼为科研洞察</span>
+          </h1>
+          <p class="af-hero-lead">
+            贯通八大物理学支柱 40 专题五维第一性原理星图、40 组 POE 反事实实时仿真（全站 43 组交互实验）、22 座范式跃迁物理史碑、20 大前沿工程案例、6 大工程实战工坊与 272 题第一性原理推演道场，并原生接入 5 模式苏格拉底流式 AI 科研工作台。
+          </p>
+
+          <div class="af-hero-actions">
+            <button type="button" class="af-btn af-btn-primary af-btn-lg" data-action="goto-curriculum">
+              <span>探索 40 专题物理星图</span>
+              <span aria-hidden="true">→</span>
+            </button>
+            <button type="button" class="af-btn af-btn-secondary af-btn-lg" data-action="goto-research">
+              <span>打开 AI 科研台</span>
+            </button>
+            <button type="button" id="btn-hero-radio" class="af-btn af-btn-secondary af-btn-lg qf-hero-radio-btn" data-action="open-radio">
+              <span>🎧 闭眼听电台（49 讲）</span>
+            </button>
+          </div>
+
+          <div class="af-hero-traits">
+            <span class="af-trait-chip"><span class="af-trait-dot"></span>40 专题五维第一性原理 · 8 大支柱</span>
+            <span class="af-trait-chip"><span class="af-trait-dot"></span>6 大工程实战工坊 · 272 推演题</span>
+            <span class="af-trait-chip"><span class="af-trait-dot"></span>6 维能力雷达 · 苏格拉底 AI 教练</span>
+          </div>
+        </div>
+
+        <div class="af-hero-right">
+          <div id="hero-sandbox-host" aria-label="3秒直觉互动物理沙盒"></div>
+        </div>
+      </section>
+
+      <!-- Stripe 4-Column Hairline KPI Bar -->
+      <section class="af-kpi-strip" aria-label="物理研习与科研进度概览">
+        <div class="af-kpi-item af-kpi-accent">
+          <div class="af-kpi-label"><span>已掌握物理专题</span><span class="af-badge af-badge-mono">8 支柱</span></div>
+          <div class="af-kpi-value">
+            <span id="kpi-mastered-topics">0</span><span class="af-kpi-denom">/ 40</span>
+          </div>
+          <div class="af-kpi-sub">覆盖经典筑基至规范场前沿 4 阶梯度</div>
+        </div>
+
+        <div class="af-kpi-item af-kpi-crimson">
+          <div class="af-kpi-label"><span>错题熔炉待清零</span><span class="af-badge af-badge-mono">272 题库</span></div>
+          <div class="af-kpi-value">
+            <span id="kpi-mistakes-count">0</span><span class="af-kpi-denom">题</span>
+          </div>
+          <div class="af-kpi-sub">原地无压重做清零 · 靶向攻克物理盲区</div>
+        </div>
+
+        <div class="af-kpi-item af-kpi-emerald">
+          <div class="af-kpi-label"><span>云端科研笔记</span><span class="af-badge af-badge-mono">SQLite</span></div>
+          <div class="af-kpi-value">
+            <span id="kpi-notes-count">0</span><span class="af-kpi-denom">篇</span>
+          </div>
+          <div class="af-kpi-sub">流式物理推导一键沉淀与 Markdown 导出</div>
+        </div>
+
+        <div class="af-kpi-item af-kpi-amber">
+          <div class="af-kpi-label"><span>今日待巩固复习</span><span class="af-badge af-badge-mono">SM-2</span></div>
+          <div class="af-kpi-value">
+            <span id="kpi-due-count">0</span><span class="af-kpi-denom">专题</span>
+          </div>
+          <div class="af-kpi-sub">艾宾浩斯遗忘曲线自适应调度提醒</div>
+        </div>
+      </section>
+
+      <!-- 6-Dimensional First-Principles Capability Radar -->
+      <section id="lobby-radar-host" class="af-lobby-radar-section" aria-label="六维第一性原理物理能力雷达" style="margin-bottom:24px;"></section>
+
+      <!-- 4-Dimension Core Closed-Loop Cards -->
+      <section class="af-loop-section" aria-label="四维物理研习闭环">
+        <div class="af-loop-head">
+          <div>
+            <h2>四维物理研习闭环</h2>
+            <p>从第一性原理与交互实验、历史范式危机、工程技术迁移到推演内化与 AI 科研共创，全站节点一键跨页联动。</p>
+          </div>
+        </div>
+
+        <div class="af-loop-grid">
+          <article class="af-loop-card">
+            <div>
+              <span class="af-loop-num">01 · CURRICULUM</span>
+              <h3>物理星图与交互仿真</h3>
+              <p>串联力学变分、电磁光学、热统熵增、时空引力、量子力学、凝聚态、粒子场论与宇宙流体 8 大支柱，40/40 核心专题全量内置实时物理仿真实验。</p>
+              <div class="af-loop-meta">
+                <span class="af-loop-tag">40 专题</span>
+                <span class="af-loop-tag">SVG 物理星图</span>
+                <span class="af-loop-tag">40 组专题仿真</span>
+              </div>
+            </div>
+            <div class="af-loop-actions">
+              <button type="button" class="af-btn af-btn-secondary af-btn-sm" data-action="goto-curriculum">进入物理星图 →</button>
+            </div>
+          </article>
+
+          <article class="af-loop-card">
+            <div>
+              <span class="af-loop-num">02 · CHRONICLE</span>
+              <h3>物理史脉与范式跃迁</h3>
+              <p>沿六大物理纪元回望 22 座思想丰碑：看实验反常如何撕裂旧理论危机，催生守恒律、场方程与量子革命并在数十年后重塑人类文明。</p>
+              <div class="af-loop-meta">
+                <span class="af-loop-tag">6 大纪元</span>
+                <span class="af-loop-tag">22 里程碑</span>
+                <span class="af-loop-tag">演化轨迹图</span>
+              </div>
+            </div>
+            <div class="af-loop-actions">
+              <button type="button" class="af-btn af-btn-secondary af-btn-sm" data-action="goto-history">展开物理史脉 →</button>
+            </div>
+          </article>
+
+          <article class="af-loop-card">
+            <div>
+              <span class="af-loop-num">03 · TRANSFER</span>
+              <h3>跨学科案例启迪</h3>
+              <p>深度拆解半导体能带芯片、LIGO 激光干涉、托卡马克核聚变、超导量子比特、巨磁阻自旋芯片与事件视界黑洞成像等 20 项工程突破，全量配备 4 步迁移卡与实时仿真。</p>
+              <div class="af-loop-meta">
+                <span class="af-loop-tag">20 案例</span>
+                <span class="af-loop-tag">6 大实战工坊</span>
+                <span class="af-loop-tag">20 个实时仿真</span>
+              </div>
+            </div>
+            <div class="af-loop-actions">
+              <button type="button" class="af-btn af-btn-secondary af-btn-sm" data-action="goto-cases">探索案例启迪 →</button>
+              <button type="button" class="af-btn af-btn-ghost af-btn-sm" data-action="goto-workshop" style="color:var(--af-accent);border-color:var(--af-accent-border);background:var(--af-accent-soft);">🛠 实战工坊 (6)</button>
+            </div>
+          </article>
+
+          <article class="af-loop-card">
+            <div>
+              <span class="af-loop-num">04 · DOJO &amp; AI LAB</span>
+              <h3>推演道场与苏格拉底 AI 科研台</h3>
+              <p>全站 272 题融合经典推演与费米估算/量纲排雷/极限边界/工程降阶/多场瓶颈五大第一性原理题型，错题入炉驱动 SRS 曲线；深水区一键携误差快照进入 5 模式苏格拉底 AI 科研台。</p>
+              <div class="af-loop-meta">
+                <span class="af-loop-tag">272 推演题</span>
+                <span class="af-loop-tag">SRS + 6 维雷达</span>
+                <span class="af-loop-tag">5 模式 AI</span>
+              </div>
+            </div>
+            <div class="af-loop-actions">
+              <button type="button" class="af-btn af-btn-secondary af-btn-sm" data-action="goto-dojo">推演道场</button>
+              <button type="button" class="af-btn af-btn-primary af-btn-sm" data-action="goto-research">AI 科研台 →</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <footer class="af-footer">
+        <div class="af-footer-brand">
+          <span>格物天枢 · QuantaForge V3.3</span>
+          <span>·</span>
+          <span>离线 KaTeX 渲染 · 本地与云端双轨同步</span>
+        </div>
+        <div>
+          由 <a class="af-footer-link" href="https://claudeai.chat/?ref=quantaforge&from=footer" target="_blank" rel="noopener noreferrer">从简 AI 科研生态</a> 提供模型接口与统一身份支持
+        </div>
+      </footer>
+    </main>
+
+    <!-- ==================== VIEW 2..6 CONTAINERS ==================== -->
+    <main id="view-curriculum" class="view" aria-label="物理学知识体系与星图"></main>
+    <main id="view-history" class="view" aria-label="物理史脉与演化轨迹"></main>
+    <main id="view-cases" class="view" aria-label="跨学科前沿工程案例启迪"></main>
+    <main id="view-dojo" class="view" aria-label="物理推演道场与错题熔炉"></main>
+    <main id="view-research" class="view" aria-label="AI 物理科研深化工作台"></main>
+
+    <!-- ==================== SLIDE-OUT RIGHT DRAWERS ==================== -->
+    <div id="drawer-backdrop" class="af-drawer-backdrop" aria-hidden="true"></div>
+
+    <aside id="drawer-formulas" class="af-drawer" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="drawer-formulas-title">
+      <div class="af-drawer-header">
+        <div>
+          <h2 id="drawer-formulas-title" class="af-drawer-title">核心物理方程速查与进度</h2>
+          <p class="af-drawer-sub">实时检索全站 40 个核心物理专题主方程，点击直达精讲与实验</p>
+        </div>
+        <button type="button" class="af-drawer-close" data-close-drawer aria-label="关闭方程速查抽屉">×</button>
+      </div>
+      <div class="af-drawer-body">
+        <div id="drawer-progress-summary"></div>
+        <div class="af-search-wrap" style="max-width:none;">
+          <span class="af-search-icon" aria-hidden="true">⌕</span>
+          <input id="formula-search-input" class="af-input" type="search" placeholder="检索专题名、代号、支柱或物理方程关键字..." autocomplete="off" />
+        </div>
+        <div id="formula-list-host" style="display:flex;flex-direction:column;gap:10px;"></div>
+      </div>
+    </aside>
+
+    <aside id="drawer-account" class="af-drawer" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="drawer-account-title">
+      <div class="af-drawer-header">
+        <div>
+          <h2 id="drawer-account-title" class="af-drawer-title">平台账号与 AI 模型接口</h2>
+          <p class="af-drawer-sub">从简统一账号免配置直连，亦支持自定义 OpenAI 兼容接口</p>
+        </div>
+        <button type="button" class="af-drawer-close" data-close-drawer aria-label="关闭账号与模型抽屉">×</button>
+      </div>
+      <div class="af-drawer-body">
+        <div id="account-drawer-body"></div>
+      </div>
+    </aside>
+
+    <aside id="drawer-radio" class="af-drawer" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="drawer-radio-title">
+      <div class="af-drawer-header">
+        <div>
+          <h2 id="drawer-radio-title" class="af-drawer-title">格物电台 · 物理随身听</h2>
+          <p class="af-drawer-sub">闭眼听物理 · 支持锁屏播控、蓝牙耳机切讲与自动断点续播</p>
+        </div>
+        <button type="button" class="af-drawer-close" data-close-drawer aria-label="关闭物理随身听抽屉">×</button>
+      </div>
+      <div class="af-drawer-body">
+        <div id="radio-drawer-body" style="display:flex;flex-direction:column;gap:14px;"></div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Persistent Bottom Radio Mini Player Bar Host -->
+  <div id="qf-radio-bar-host"></div>
+
+  <!-- Global Toast Container -->
+  <div id="toast-container" class="af-toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- KaTeX (local self-hosted) + Main ESM Application Entry -->
+  <script src="./vendor/katex/katex.min.js"></script>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
